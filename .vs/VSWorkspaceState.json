@@ -5,8 +5,9 @@
     "\\backend\\deployment",
     "\\frontend",
     "\\frontend\\deployment",
-    "\\frontend\\public"
+    "\\frontend\\public",
+    "\\nginx"
   ],
-  "SelectedNode": "\\backend",
+  "SelectedNode": "\\nginx\\nginx.conf",
   "PreviewInSolutionExplorer": false
 }

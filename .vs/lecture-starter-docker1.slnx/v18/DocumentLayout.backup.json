@@ -7,6 +7,10 @@
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:docker-compose.yaml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vlads\\lecture-starter-docker1\\nginx\\nginx.conf||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:nginx\\nginx.conf||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vlads\\lecture-starter-docker1\\frontend\\deployment\\Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\deployment\\Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
@@ -30,8 +34,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "nginx.conf",
+              "DocumentMoniker": "C:\\Users\\vlads\\lecture-starter-docker1\\nginx\\nginx.conf",
+              "RelativeDocumentMoniker": "nginx\\nginx.conf",
+              "ToolTip": "C:\\Users\\vlads\\lecture-starter-docker1\\nginx\\nginx.conf",
+              "RelativeToolTip": "nginx\\nginx.conf",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-19T08:08:43.731Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -40,14 +57,14 @@
               "RelativeDocumentMoniker": "docker-compose.yaml",
               "ToolTip": "C:\\Users\\vlads\\lecture-starter-docker1\\docker-compose.yaml",
               "RelativeToolTip": "docker-compose.yaml",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAkwEAAAAAOAAAAAAAAAA==",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAE8AAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
               "WhenOpened": "2026-11-24T14:11:29.073Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": ".dockerignore",
               "DocumentMoniker": "C:\\Users\\vlads\\lecture-starter-docker1\\backend\\.dockerignore",
               "RelativeDocumentMoniker": "backend\\.dockerignore",
@@ -59,7 +76,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Dockerfile",
               "DocumentMoniker": "C:\\Users\\vlads\\lecture-starter-docker1\\frontend\\deployment\\Dockerfile",
               "RelativeDocumentMoniker": "frontend\\deployment\\Dockerfile",
@@ -67,12 +84,11 @@
               "RelativeToolTip": "frontend\\deployment\\Dockerfile",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-11-14T10:22:06.424Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-14T10:22:06.424Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Dockerfile",
               "DocumentMoniker": "C:\\Users\\vlads\\lecture-starter-docker1\\backend\\deployment\\Dockerfile",
               "RelativeDocumentMoniker": "backend\\deployment\\Dockerfile",
@@ -80,12 +96,11 @@
               "RelativeToolTip": "backend\\deployment\\Dockerfile",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-11-14T10:20:40.288Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-14T10:20:40.288Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": ".dockerignore",
               "DocumentMoniker": "C:\\Users\\vlads\\lecture-starter-docker1\\frontend\\.dockerignore",
               "RelativeDocumentMoniker": "frontend\\.dockerignore",
