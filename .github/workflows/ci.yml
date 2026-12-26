@@ -81,7 +81,7 @@ jobs:
       - name: Validate nginx.conf syntax
         run: |
           if [ -f nginx/nginx.conf ]; then
-            sed 's/\bapi\b/127.0.0.1/g' nginx/nginx.conf > /tmp/nginx-ci.conf
+            sed -E 's/\b(api|web)\b/127.0.0.1/g' nginx/nginx.conf > /tmp/nginx-ci.conf
             docker run --rm \
               -v "/tmp/nginx-ci.conf:/etc/nginx/nginx.conf:ro" \
               -v "${{ github.workspace }}/nginx/certs:/etc/nginx/certs:ro" \
@@ -89,6 +89,7 @@ jobs:
           else
             echo "nginx/nginx.conf not found, skipping."
           fi
+
 
   build:
     needs: lint-and-test
